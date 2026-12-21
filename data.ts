@@ -33,7 +33,7 @@ export const SERVICES: Service[] = [
     short: 'Residential, commercial, industrial, diplomatic and NGO guarding, with mobile patrols and 24/7 mobile response.',
     icon: ShieldCheck,
     image: '/images/manned-guarding.jpg',
-    imageAlt: 'Uniformed Caste(sk) Security guards on duty',
+    imageAlt: 'A uniformed Castesk Security guard on duty',
   },
   {
     slug: 'k9-security',
@@ -41,7 +41,7 @@ export const SERVICES: Service[] = [
     short: 'Trained security dogs for site protection, event security and specialized guarding operations.',
     icon: PawPrint,
     image: '/images/k9-security.jpg',
-    imageAlt: 'Caste(sk) Security K9 handler with a security dog',
+    imageAlt: 'Castesk Security K9 handler with a security dog',
   },
   {
     slug: 'technical-integrated-security',
@@ -57,7 +57,7 @@ export const SERVICES: Service[] = [
     short: 'Cash security solutions, journey management, travel risk management and route security planning.',
     icon: Route,
     image: '/images/cash-journey.jpg',
-    imageAlt: 'Caste(sk) Security vehicle',
+    imageAlt: 'Castesk Security Company vehicle with contact details',
   },
   {
     slug: 'facilities-specialized-support',
@@ -65,7 +65,7 @@ export const SERVICES: Service[] = [
     short: 'VIP protection, security training, consulting, crisis management and remote-site medical and fire rescue support.',
     icon: LifeBuoy,
     image: '/images/specialized-support.jpg',
-    imageAlt: 'Caste(sk) Security personnel in reflective safety vests',
+    imageAlt: 'Castesk Security personnel in reflective safety vests',
   },
 ]
 

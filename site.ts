@@ -1,7 +1,7 @@
 // Single source of truth for company details. Edit here and the whole site updates.
 export const SITE = {
-  name: 'Caste(sk) Security Limited',
-  shortName: 'Caste(sk) Security',
+  name: 'Castesk Security Limited',
+  shortName: 'Castesk Security',
   hq: ['Newline Business Suites', 'Narok-Nakuru Highway', 'Narok, Kenya'],
   branches: ['Nairagie-Enkare', 'Joska'],
   phones: [
@@ -22,4 +22,21 @@ export const NAV: NavItem[] = [
   { label: 'Leadership', to: '/leadership' },
   { label: 'Insights', to: '/insights' },
   { label: 'Contact', to: '/contact' },
+]
+
+// Branch details. Add `phone`, `hours` and `services` for each branch once confirmed;
+// the homepage shows only the fields that are filled in.
+export type Branch = {
+  name: string
+  role: 'Headquarters' | 'Branch'
+  address?: string[]
+  phone?: { display: string; tel: string }
+  hours?: string
+  services?: string[]
+}
+
+export const BRANCHES: Branch[] = [
+  { name: 'Narok', role: 'Headquarters', address: ['Newline Business Suites', 'Narok-Nakuru Highway', 'Narok, Kenya'] },
+  { name: 'Nairagie-Enkare', role: 'Branch' },
+  { name: 'Joska', role: 'Branch' },
 ]

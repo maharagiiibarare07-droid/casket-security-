@@ -1,4 +1,4 @@
-# Caste(sk) Security Limited – public website
+# Castesk Security Limited – public website
 
 Vite + React + TypeScript + Tailwind CSS v4. Deploys to Vercel with no extra configuration.
 

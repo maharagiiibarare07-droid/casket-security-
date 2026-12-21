@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy-950: #050809;
+  --color-navy-900: #0b1114;
+  --color-navy-800: #141d22;
+  --color-navy-700: #1f2d34;
+
+  --color-accent-400: #3cc3cd;
+  --color-accent-500: #22a9b5;
+  --color-accent-600: #168994;
+  --color-accent-700: #0f7480;
+  --color-accent-800: #0b5d67;
+
+  --color-moss-100: #eef0e1;
+  --color-moss-600: #56622e;
+
+  --color-fog: #f2f5f6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: #334155;
+    background: #ffffff;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--color-navy-900);
+    letter-spacing: -0.015em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent-400);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section { @apply py-16 sm:py-24; }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3.5 text-sm font-bold tracking-wide transition duration-200 active:scale-[0.98];
+  }
+  .btn-sm { @apply px-4 py-2.5; }
+  .btn-primary { @apply bg-accent-700 text-white hover:bg-accent-600 active:bg-accent-800; }
+  .btn-outline { @apply border-2 border-white/70 text-white hover:bg-white hover:text-navy-900; }
+  .btn-light { @apply bg-white text-navy-900 hover:bg-fog; }
+  .btn-secondary { @apply border-2 border-navy-800 text-navy-800 hover:bg-navy-800 hover:text-white; }
+
+  .rule { @apply mb-5 block h-1 w-12 bg-accent-600; }
+
+  .footer-h { @apply mb-4 text-sm font-bold text-white; }
+  .footer-link { @apply text-sm text-white/75 transition hover:text-white; }
+
+  .skip-link {
+    @apply absolute left-4 top-4 z-[100] -translate-y-24 rounded-sm bg-white px-4 py-2 text-sm font-bold text-navy-900 shadow-lg focus:translate-y-0;
+  }
+}

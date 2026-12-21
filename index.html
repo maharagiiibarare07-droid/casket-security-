@@ -18,7 +18,7 @@
       property="og:description"
       content="Reliable, professional and integrated security solutions across Kenya."
     />
-    <meta property="og:image" content="/images/hero.jpg" />
+    <meta property="og:image" content="https://casket-security.vercel.app/images/hero.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,13 +45,7 @@
     </script>
   </head>
   <body>
-    <div id="root"></div><script>
-addEventListener('error',function(e){
-  if(!(e.message||(e.target&&e.target.tagName==='SCRIPT')))return;
-  var r=document.getElementById('root');
-  if(r)r.innerHTML='<pre style="padding:16px;white-space:pre-wrap;font:13px monospace;color:#b91c1c">'+String(e.message||('Failed to load '+e.target.src)).replace(/</g,'&lt;')+'</pre>';
-},true);
-    </script>
-    <script type="module" src="/src/main.jsx"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
